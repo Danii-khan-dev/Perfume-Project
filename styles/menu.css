@@ -1,0 +1,280 @@
+  /* Professional Header Styles */
+    .header-wrapper {
+        background: linear-gradient(90deg, #2c3e50, #4ca1af);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .main {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .left-section {
+        flex: 0 0 auto;
+    }
+
+    .left-section h1 {
+        margin: 0;
+        color: white;
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+    }
+
+    .left-section a {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    .left-section h1:hover {
+        transform: translateY(-2px);
+    }
+
+    .center {
+        display: flex;
+        gap: 30px;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .center a {
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.9);
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-size: 16px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .center a:hover {
+        color: white;
+        background: rgba(255, 255, 255, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .center a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: white;
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+    }
+
+    .center a:hover::after {
+        width: 70%;
+    }
+
+    .right-section {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .right-section form {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 5px 15px;
+        border-radius: 25px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .right-section input[type="text"] {
+        background: transparent;
+        border: none;
+        padding: 8px 0;
+        color: white;
+        font-size: 14px;
+        width: 180px;
+        outline: none;
+    }
+
+    .right-section input[type="text"]::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    .right-section input[type="submit"] {
+        background: white;
+        color: #667eea;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .right-section input[type="submit"]:hover {
+        background: #f8f9fa;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    /* User Profile Styles */
+    .user-profile {
+        position: relative;
+        cursor: pointer;
+    }
+
+    .user-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 18px;
+        transition: all 0.3s ease;
+        border: 2px solid white;
+    }
+
+    .user-icon:hover {
+        transform: scale(1.1);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .dropdown-menu {
+        position: absolute;
+        top: 50px;
+        right: 0;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        width: 280px;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+        overflow: hidden;
+    }
+
+    .user-profile:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .user-info {
+        padding: 20px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+
+    .user-name {
+        font-size: 14px;
+        opacity: 0.9;
+    }
+
+    .menu-items {
+        padding: 15px 0;
+    }
+
+    .menu-item {
+        display: block;
+        padding: 12px 20px;
+        color: #333;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        border-left: 3px solid transparent;
+    }
+
+    .menu-item:hover {
+        background: #f8f9fa;
+        border-left-color: #667eea;
+        color: #667eea;
+        padding-left: 25px;
+    }
+
+    .logout-btn {
+        border-top: 1px solid #eee;
+    }
+
+    .logout-btn .menu-item {
+        color: #e74c3c;
+    }
+
+    /* Login Button */
+    .login-button {
+        background: white;
+        color: #667eea;
+        padding: 10px 25px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+    }
+
+    .login-button:hover {
+        background: transparent;
+        color: white;
+        border-color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+        .main {
+            padding: 15px 20px;
+            flex-wrap: wrap;
+        }
+        
+        .center {
+            order: 3;
+            width: 100%;
+            margin-top: 15px;
+            justify-content: flex-start;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+        
+        .center a {
+            white-space: nowrap;
+        }
+        
+        .right-section {
+            margin-left: auto;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .main {
+            padding: 12px 15px;
+        }
+        
+        .left-section h1 {
+            font-size: 24px;
+        }
+        
+        .center {
+            display: none; /* Consider mobile menu for categories */
+        }
+        
+        .right-section input[type="text"] {
+            width: 120px;
+        }
+    }

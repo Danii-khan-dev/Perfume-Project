@@ -1,0 +1,134 @@
+body{
+	background-color:rgba(0,0,0,0.08);
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Product Container */
+
+.products{
+	width:90%;
+	display:flex;
+	margin:auto;
+	flex-wrap:wrap;
+	justify-content:center;
+	gap:20px;
+}
+
+/* Card Design */
+
+.products .card{
+	width:300px;
+	height:auto;
+	border:1px solid rgba(0,0,0,0.15);
+	border-radius:15px;
+	text-align:center;
+	background-color:white;
+	overflow:hidden;
+	box-shadow:0 5px 15px rgba(0,0,0,0.1);
+	transition:0.3s;
+}
+
+/* Card Hover */
+
+.products .card:hover{
+	transform:translateY(-8px);
+	box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Image Container */
+
+.products .card .pic{
+	width:100%;
+	height:250px;
+	overflow:hidden;
+}
+
+.products .card .pic img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+	border-radius:15px 15px 0 0;
+	transition:0.5s;
+}
+
+/* Image Zoom */
+
+.products .card .pic img:hover{
+	transform:scale(1.1);
+}
+
+/* Text Section */
+
+.products .card .text{
+	margin-top:10px;
+	padding:0 10px;
+}
+
+.products a{
+	text-decoration:none;
+	color:black;
+}
+
+.products .card .text s{
+	color:red;
+	margin-left:5px;
+}
+
+/* Button Section */
+
+.products .card .button{
+	margin:20px 0;
+}
+
+.products .card .button .ancor{
+	padding:10px 40px;
+	background:linear-gradient(90deg,#2c3e50,#4ca1af);
+	color:white;
+	text-decoration:none;
+	border-radius:5px;
+	font-size:14px;
+	transition:0.3s;
+}
+
+.products .card .button .ancor:hover{
+	background:black;
+}
+
+/* Optional Size Variations */
+
+.card-small{
+	width:250px;
+}
+
+.card-large{
+	width:380px;
+}
+
+/* Responsive Design */
+
+/* Tablet */
+
+@media (max-width:992px){
+
+	.products{
+		width:95%;
+	}
+
+	.products .card{
+		width:260px;
+	}
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+	.products{
+		flex-direction:column;
+		align-items:center;
+	}
+
+	.products .card{
+		width:90%;
+	}
+}
